@@ -1,0 +1,63 @@
+# LAÇOS LIVRES — Landing Page
+
+Landing page do curso **LAÇOS LIVRES: Guia de Libertação para Familiares de Dependentes Químicos**.
+
+## Estrutura
+
+```
+lacos-livres-landing/
+├── index.html        ← Página principal
+├── css/
+│   └── style.css     ← Todos os estilos
+├── js/
+│   └── main.js       ← FAQ accordion, scroll reveal, sticky CTA
+└── README.md
+```
+
+## Como publicar no GitHub Pages
+
+1. Crie um repositório no GitHub (ex: `lacos-livres-landing`)
+2. Faça upload de todos os arquivos mantendo a estrutura de pastas
+3. Vá em **Settings → Pages**
+4. Em **Source**, selecione `Deploy from a branch`
+5. Escolha a branch `main` e pasta `/ (root)`
+6. Clique em **Save**
+7. Aguarde 1-2 minutos — sua URL será: `https://seu-usuario.github.io/lacos-livres-landing/`
+
+## Link do Kiwify
+
+O link de compra `https://pay.kiwify.com.br/NDxh5O4` já está inserido em **todos** os botões:
+
+- Botão hero (`QUERO LAÇOS LIVRES →`)
+- Botão no bloco de preço
+- Botão no CTA final
+- Botão sticky (mobile)
+
+Para alterar o link, busque por `pay.kiwify.com.br` no `index.html` e substitua todas as ocorrências.
+
+## Adicionar link do VIRADA
+
+No `index.html` do repositório VIRADA, localize os botões com `href="#"` e substitua:
+
+```html
+<a href="https://pay.kiwify.com.br/SEU-LINK-VIRADA" class="btn-primary btn-full">
+  QUERO COMEÇAR MINHA VIRADA →
+</a>
+```
+
+## Paleta de cores
+
+| Variável   | Hex       | Uso                         |
+|------------|-----------|-----------------------------|
+| `--wine`   | `#4A0E2E` | Fundo hero, header, rodapé  |
+| `--rose`   | `#8B2252` | Strip, destaques, gradiente |
+| `--gold`   | `#C9984A` | Botões, destaques, labels   |
+| `--cream`  | `#FDF6F0` | Fundo geral                 |
+| `--light`  | `#F9EEF3` | Cards, seções secundárias   |
+
+## Customizações rápidas
+
+- **Preço:** busque `R$ 97` no `index.html`
+- **Depoimentos:** seção `testimonials`
+- **Foto do autor:** substitua o emoji por `<img>`
+- **Link de compra:** substitua todas as ocorrências de `pay.kiwify.com.br/NDxh5O4`
